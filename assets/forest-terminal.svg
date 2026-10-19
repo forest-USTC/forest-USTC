@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" role="img" aria-labelledby="title desc">
+<title id="title">Forest · 杨鸿森 · AI Product Manager</title>
+<desc id="desc">浅色终端依次显示产品研究、用户洞察与 Agent 工作流，点击图片查看 Forest 的公开项目。</desc>
+<style>
+ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"PingFang SC","Microsoft YaHei",monospace;fill:#526273;font-size:18px}
+ .blue{fill:#286eaf}.green{fill:#288256}.muted{fill:#66788a}.small{font-size:14px}.strong{font-weight:600}
+ .step{animation:appear 9s both infinite}.s2{animation-delay:.4s}.s3{animation-delay:.8s}.s4{animation-delay:1.2s}.s5{animation-delay:1.6s}.s6{animation-delay:2s}
+ .cursor{animation:blink 1.1s steps(1) infinite}
+ @keyframes appear{0%{opacity:0;transform:translateY(4px)}7%,94%,100%{opacity:1;transform:translateY(0)}}
+ @keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}
+ @media(prefers-reduced-motion:reduce){.step,.cursor{animation:none;opacity:1}}
+</style>
+<rect x="1" y="1" width="958" height="488" rx="18" fill="#f8fafb" stroke="#d8e0e7" stroke-width="2"/>
+<path d="M19 2h922a17 17 0 0 1 17 17v35H2V19A17 17 0 0 1 19 2" fill="#eef2f5"/>
+<path d="M2 54h956" stroke="#d8e0e7"/>
+<circle cx="27" cy="28" r="7" fill="#ec6a65"/><circle cx="51" cy="28" r="7" fill="#e9ba50"/><circle cx="75" cy="28" r="7" fill="#5ab879"/>
+<text x="480" y="33" text-anchor="middle" class="small muted">forest@mac — forest-USTC — ~/projects</text>
+<text x="48" y="103" class="strong">FOREST / PRODUCT WORKSPACE</text>
+<g class="step"><text x="48" y="149"><tspan class="green">[ OK ]</tspan> /research    产品研究 · 让判断有据可查</text></g>
+<g class="step s2"><text x="48" y="185"><tspan class="green">[ OK ]</tspan> /users       用户洞察 · 从真实问题出发</text></g>
+<g class="step s3"><text x="48" y="221"><tspan class="green">[ OK ]</tspan> /workflows   Agent &amp; Skills · 沉淀可复用方法</text></g>
+<g class="step s4"><text x="48" y="278" class="blue strong">forest@mac ~ % <tspan fill="#526273" font-weight="400">whoami</tspan></text><text x="48" y="315">杨鸿森 / Forest · AI Product Manager</text></g>
+<g class="step s5"><text x="48" y="370" class="blue strong">forest@mac ~ % <tspan fill="#526273" font-weight="400">open ./projects</tspan></text><rect x="385" y="353" width="10" height="21" fill="#286eaf" class="cursor"/></g>
+<path d="M48 407h864" stroke="#dce3e9"/>
+<g class="step s6"><circle cx="55" cy="447" r="4" fill="#288256"/><text x="69" y="452" class="small green">READY TO EXPLORE</text><text x="912" y="452" text-anchor="end" class="small blue">VIEW PUBLIC PROJECTS →</text></g>
+</svg>
