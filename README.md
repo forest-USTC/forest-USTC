@@ -1,46 +1,73 @@
-# Hi, I'm Forest 👋
+<a href="#selected-projects">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/forest-profile.png">
+    <img src="./assets/forest-profile.gif" width="100%" alt="Forest · AI Products & Agent Workflows">
+  </picture>
+</a>
 
-[![Forest 的终端主页：杨鸿森 · AI 产品经理，点击查看公开项目](assets/forest-terminal.svg)](https://github.com/forest-USTC?tab=repositories)
+# Forest · AI 产品与 Agent 工作流
 
-<p align="center"><sub>点击终端，探索我的公开项目 · Explore my projects</sub></p>
+我是杨鸿森，AI 产品经理，计算机科学与技术背景。我用文档和代码做产品研究，用原型验证流程，把反复使用的方法做成工具和 Skills。
 
-我是杨鸿森，一名关注 AI 产品与 Agent 工作流的产品经理。
+[精选项目 ↓](#selected-projects) · [工作台 ↓](#workbench) · [写作与方法 ↓](#writing-and-workflows) · [全部仓库 ↗](https://github.com/forest-USTC?tab=repositories)
 
-我喜欢从真实场景出发，把用户问题拆成清晰的产品流程，再用原型、工具和反馈验证想法。这里记录了我的产品研究工具、可复用的 AI Skills，以及一些解决日常问题的小项目。
+## Selected Projects
 
-🔎 [产品研究](https://github.com/forest-USTC/featurelens-research) · 🧩 [AI Skills](https://github.com/forest-USTC/ai-skills) · 📂 [全部项目](https://github.com/forest-USTC?tab=repositories)
+<table>
+  <thead>
+    <tr>
+      <th width="160">预览</th>
+      <th width="430">项目</th>
+      <th width="130">最近提交</th>
+      <th width="65">Stars</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/forest-USTC/featurelens-research"><img src="./assets/featurelens.png" width="160" alt="知微流程：文档、引用、报告"></a></td>
+      <td>
+        <strong>FeatureLens Research · 知微</strong><br>
+        把文档和代码线索整理成可追溯的功能研究报告，区分事实、推断和待验证问题。支持 Python CLI 与 MCP。<br>
+        <a href="https://github.com/forest-USTC/featurelens-research">仓库 ↗</a> · <a href="https://github.com/forest-USTC/featurelens-research/blob/main/examples/document-research.md">研究报告示例 ↗</a>
+      </td>
+      <td align="center"><a href="https://github.com/forest-USTC/featurelens-research/commits/main/"><img src="https://img.shields.io/github/last-commit/forest-USTC/featurelens-research/main?style=flat-square&amp;label=&amp;color=397452" alt="知微最近提交"></a></td>
+      <td align="center"><a href="https://github.com/forest-USTC/featurelens-research"><img src="https://img.shields.io/github/stars/forest-USTC/featurelens-research?style=flat-square&amp;label=&amp;color=397452" alt="知微 Star 数"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/forest-USTC/pi-harness-study"><img src="./assets/pi-harness.png" width="160" alt="Pi Harness 实验：工具、会话、验收"></a></td>
+      <td>
+        <strong>Pi Harness Study · Agent 工程实验</strong><br>
+        8 个可运行的实验，从工具调用和会话上下文，做到用证据判断 Agent 是否完成任务。<br>
+        <a href="https://github.com/forest-USTC/pi-harness-study">仓库 ↗</a> · <a href="https://github.com/forest-USTC/pi-harness-study/blob/main/guide/intro.md">教程 ↗</a>
+      </td>
+      <td align="center"><a href="https://github.com/forest-USTC/pi-harness-study/commits/main/"><img src="https://img.shields.io/github/last-commit/forest-USTC/pi-harness-study/main?style=flat-square&amp;label=&amp;color=397452" alt="Pi Harness Study 最近提交"></a></td>
+      <td align="center"><a href="https://github.com/forest-USTC/pi-harness-study"><img src="https://img.shields.io/github/stars/forest-USTC/pi-harness-study?style=flat-square&amp;label=&amp;color=397452" alt="Pi Harness Study Star 数"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/forest-USTC/totoro-desktop-pet"><img src="./assets/desktop-pet.png" width="160" alt="桌宠交互：输入、任务、状态"></a></td>
+      <td>
+        <strong>Totoro Desktop Pet · 龙猫桌宠</strong><br>
+        macOS 像素桌宠。拖入文件就能启动 Claude Code 任务，桌宠用表情反馈任务状态，也支持离线语音唤醒。<br>
+        <a href="https://github.com/forest-USTC/totoro-desktop-pet">仓库 ↗</a> · <a href="https://github.com/forest-USTC/totoro-desktop-pet/blob/main/docs/overview.svg">功能一览 ↗</a>
+      </td>
+      <td align="center"><a href="https://github.com/forest-USTC/totoro-desktop-pet/commits/main/"><img src="https://img.shields.io/github/last-commit/forest-USTC/totoro-desktop-pet/main?style=flat-square&amp;label=&amp;color=397452" alt="龙猫桌宠最近提交"></a></td>
+      <td align="center"><a href="https://github.com/forest-USTC/totoro-desktop-pet"><img src="https://img.shields.io/github/stars/forest-USTC/totoro-desktop-pet?style=flat-square&amp;label=&amp;color=397452" alt="龙猫桌宠 Star 数"></a></td>
+    </tr>
+  </tbody>
+</table>
+
+## Workbench
+
+- **研究证据** · 功能结论如何保留出处，让后来的人能复查？
+- **任务验收** · Agent 用什么证据证明任务做完了？
+- **人机交互** · 任务跑在后台时，用户怎样一眼看懂进度，并在需要时介入？
+
+## Writing and Workflows
+
+- [Forest Writing Skill ↗](https://github.com/forest-USTC/forest-writing-skill) · 围绕 AI 和产品做长文共创，从梳理思路到逐步打磨。
+- [电商视觉策划 Skill ↗](https://github.com/forest-USTC/ecommerce-visual-planning-skill) · 从购买动机出发规划主图和详情页，分步确认卖点、画面和文案。
+- [AI Skills ↗](https://github.com/forest-USTC/ai-skills) · 研究、知识同步、写作和日常工作中可复用的 Agent Skills。
 
 ---
 
-## ⭐ Featured projects
-
-把产品研究和日常工作中反复遇到的问题，做成可以复用的工具。
-
-🔎 [**FeatureLens Research · 知微**](https://github.com/forest-USTC/featurelens-research)  
-面向产品经理的功能研究工具。整理文档与代码线索，保留引用出处，区分事实、推断和待验证问题；提供 Python CLI 与 MCP 接入。
-
-🧩 [**AI Skills**](https://github.com/forest-USTC/ai-skills)  
-可复用的 Agent Skills，覆盖资料研究、知识同步、写作与日常效率场景。
-
-🎨 [**Ecommerce Visual Planning**](https://github.com/forest-USTC/ecommerce-visual-planning-skill)  
-电商主图与详情页视觉策划 Skill。从转化驱动力出发，组织卖点、画面与文案，配合分步确认和自审流程。
-
----
-
-## ✍️ Writing & workflows
-
-把想法理清楚，也把反复使用的方法沉淀下来。
-
-- [**Forest Writing Skill**](https://github.com/forest-USTC/forest-writing-skill) — AI / 产品长文共创，从梳理思路到逐步打磨。
-- [**WeChat Dual Launcher**](https://github.com/forest-USTC/wechat-dual-launcher) — macOS 微信双开工具，解决日常使用中的具体问题。
-
----
-
-## About
-
-- **AI 产品经理** · 关注用户问题、产品流程和落地验证。
-- **计算机科学与技术背景** · 用技术理解辅助产品判断。
-- **AI 工具与工作流实践** · 探索 Agent、MCP 和可复用 Skills。
-- **网球爱好者** · 也关注运动场景中的产品体验。
-
----
+<sub>工作之外，我打网球，也留意运动场景里的产品体验。</sub>
